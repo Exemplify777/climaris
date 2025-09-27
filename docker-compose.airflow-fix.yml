@@ -1,0 +1,106 @@
+version: '3.8'
+
+services:
+  # PostgreSQL Database
+  postgres:
+    image: postgis/postgis:15-3.3
+    container_name: climaris-postgres
+    environment:
+      POSTGRES_DB: climaris
+      POSTGRES_USER: climaris
+      POSTGRES_PASSWORD: climaris
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U climaris -d climaris"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - climaris-network
+
+  # Redis Cache
+  redis:
+    image: redis:7-alpine
+    container_name: climaris-redis
+    ports:
+      - "6379:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - climaris-network
+
+  # Airflow Database Setup
+  airflow-db-init:
+    image: apache/airflow:2.7.1
+    container_name: climaris-airflow-db-init
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://climaris:climaris@postgres/airflow
+      AIRFLOW__CORE__FERNET_KEY: 'your-fernet-key-here'
+    networks:
+      - climaris-network
+    command: >
+      bash -c "
+        airflow db init &&
+        airflow users create --username admin --firstname Admin --lastname User --role Admin --email admin@climaris.local --password admin
+      "
+
+  # Airflow Webserver
+  airflow-webserver:
+    image: apache/airflow:2.7.1
+    container_name: climaris-airflow-webserver
+    depends_on:
+      airflow-db-init:
+        condition: service_completed_successfully
+    environment:
+      AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://climaris:climaris@postgres/airflow
+      AIRFLOW__CORE__EXECUTOR: LocalExecutor
+      AIRFLOW__CORE__FERNET_KEY: 'your-fernet-key-here'
+      AIRFLOW__CORE__DAGS_ARE_PAUSED_AT_CREATION: 'true'
+      AIRFLOW__CORE__LOAD_EXAMPLES: 'false'
+      AIRFLOW__API__AUTH_BACKENDS: 'airflow.api.auth.backend.session,airflow.api.auth.backend.basic_auth'
+      AIRFLOW__LOGGING__LOGGING_LEVEL: 'INFO'
+    volumes:
+      - ./src/airflow:/opt/airflow/dags
+      - ./logs/airflow:/opt/airflow/logs
+    ports:
+      - "8080:8080"
+    networks:
+      - climaris-network
+    command: airflow webserver --port 8080
+
+  # Airflow Scheduler
+  airflow-scheduler:
+    image: apache/airflow:2.7.1
+    container_name: climaris-airflow-scheduler
+    depends_on:
+      airflow-db-init:
+        condition: service_completed_successfully
+    environment:
+      AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://climaris:climaris@postgres/airflow
+      AIRFLOW__CORE__EXECUTOR: LocalExecutor
+      AIRFLOW__CORE__FERNET_KEY: 'your-fernet-key-here'
+      AIRFLOW__CORE__DAGS_ARE_PAUSED_AT_CREATION: 'true'
+      AIRFLOW__CORE__LOAD_EXAMPLES: 'false'
+      AIRFLOW__LOGGING__LOGGING_LEVEL: 'INFO'
+    volumes:
+      - ./src/airflow:/opt/airflow/dags
+      - ./logs/airflow:/opt/airflow/logs
+    networks:
+      - climaris-network
+    command: airflow scheduler
+
+volumes:
+  postgres_data:
+
+networks:
+  climaris-network:
+    driver: bridge

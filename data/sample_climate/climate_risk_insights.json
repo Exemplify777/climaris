@@ -1,0 +1,262 @@
+{
+  "risk_distribution": {
+    "total_records": 14616,
+    "risk_levels": {
+      "Low": 11128,
+      "Medium": 3420,
+      "High": 68
+    },
+    "risk_stats": {
+      "count": 14616.0,
+      "mean": 7.5855227148330595,
+      "std": 13.88061382176108,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 70.0
+    }
+  },
+  "location_risks": [
+    {
+      "location": "Cairo",
+      "climate_risk_score_mean": 29.13,
+      "climate_risk_score_max": 70,
+      "climate_risk_score_std": 10.05,
+      "temperature_c_mean": 22.1,
+      "temperature_c_max": 40.22,
+      "temperature_c_min": 4.27,
+      "precipitation_mm_mean": 0.07,
+      "precipitation_mm_max": 2,
+      "precipitation_mm_sum": 128,
+      "heat_risk_sum": 51,
+      "drought_risk_sum": 1706,
+      "flood_risk_sum": 0
+    },
+    {
+      "location": "Mumbai",
+      "climate_risk_score_mean": 11.26,
+      "climate_risk_score_max": 70,
+      "climate_risk_score_std": 17.71,
+      "temperature_c_mean": 27.12,
+      "temperature_c_max": 46.89,
+      "temperature_c_min": 9.4,
+      "precipitation_mm_mean": 4.2,
+      "precipitation_mm_max": 19,
+      "precipitation_mm_sum": 7668,
+      "heat_risk_sum": 354,
+      "drought_risk_sum": 214,
+      "flood_risk_sum": 0
+    },
+    {
+      "location": "London",
+      "climate_risk_score_mean": 6.83,
+      "climate_risk_score_max": 30,
+      "climate_risk_score_std": 12.58,
+      "temperature_c_mean": 10.11,
+      "temperature_c_max": 27.41,
+      "temperature_c_min": -8.03,
+      "precipitation_mm_mean": 1.52,
+      "precipitation_mm_max": 8,
+      "precipitation_mm_sum": 2785,
+      "heat_risk_sum": 0,
+      "drought_risk_sum": 416,
+      "flood_risk_sum": 0
+    },
+    {
+      "location": "Tokyo",
+      "climate_risk_score_mean": 5.47,
+      "climate_risk_score_max": 30,
+      "climate_risk_score_std": 11.59,
+      "temperature_c_mean": 15.04,
+      "temperature_c_max": 31.84,
+      "temperature_c_min": -2.7,
+      "precipitation_mm_mean": 3.05,
+      "precipitation_mm_max": 18,
+      "precipitation_mm_sum": 5568,
+      "heat_risk_sum": 0,
+      "drought_risk_sum": 333,
+      "flood_risk_sum": 0
+    },
+    {
+      "location": "Moscow",
+      "climate_risk_score_mean": 5.06,
+      "climate_risk_score_max": 30,
+      "climate_risk_score_std": 11.23,
+      "temperature_c_mean": 5.0,
+      "temperature_c_max": 24.15,
+      "temperature_c_min": -11.87,
+      "precipitation_mm_mean": 1.79,
+      "precipitation_mm_max": 9,
+      "precipitation_mm_sum": 3278,
+      "heat_risk_sum": 0,
+      "drought_risk_sum": 308,
+      "flood_risk_sum": 0
+    },
+    {
+      "location": "Sydney",
+      "climate_risk_score_mean": 1.32,
+      "climate_risk_score_max": 40,
+      "climate_risk_score_std": 6.17,
+      "temperature_c_mean": 18.09,
+      "temperature_c_max": 35.84,
+      "temperature_c_min": 1.85,
+      "precipitation_mm_mean": 3.3,
+      "precipitation_mm_max": 10,
+      "precipitation_mm_sum": 6020,
+      "heat_risk_sum": 1,
+      "drought_risk_sum": 79,
+      "flood_risk_sum": 0
+    },
+    {
+      "location": "New York",
+      "climate_risk_score_mean": 0.89,
+      "climate_risk_score_max": 30,
+      "climate_risk_score_std": 5.08,
+      "temperature_c_mean": 11.99,
+      "temperature_c_max": 28.8,
+      "temperature_c_min": -4.74,
+      "precipitation_mm_mean": 3.34,
+      "precipitation_mm_max": 12,
+      "precipitation_mm_sum": 6108,
+      "heat_risk_sum": 0,
+      "drought_risk_sum": 54,
+      "flood_risk_sum": 0
+    },
+    {
+      "location": "S\u00e3o Paulo",
+      "climate_risk_score_mean": 0.73,
+      "climate_risk_score_max": 40,
+      "climate_risk_score_std": 4.92,
+      "temperature_c_mean": 20.03,
+      "temperature_c_max": 39.39,
+      "temperature_c_min": -1.48,
+      "precipitation_mm_mean": 3.83,
+      "precipitation_mm_max": 12,
+      "precipitation_mm_sum": 6994,
+      "heat_risk_sum": 13,
+      "drought_risk_sum": 27,
+      "flood_risk_sum": 0
+    }
+  ],
+  "temporal_patterns": {
+    "monthly": {
+      "climate_risk_score_mean": {
+        "1": 6.17,
+        "2": 6.73,
+        "3": 7.39,
+        "4": 7.78,
+        "5": 10.14,
+        "6": 10.48,
+        "7": 9.48,
+        "8": 7.11,
+        "9": 5.63,
+        "10": 7.52,
+        "11": 6.35,
+        "12": 6.17
+      },
+      "climate_risk_score_max": {
+        "1": 30,
+        "2": 30,
+        "3": 40,
+        "4": 70,
+        "5": 70,
+        "6": 70,
+        "7": 70,
+        "8": 70,
+        "9": 40,
+        "10": 30,
+        "11": 30,
+        "12": 30
+      },
+      "temperature_c_mean": {
+        "1": 7.48,
+        "2": 10.71,
+        "3": 15.23,
+        "4": 20.36,
+        "5": 24.36,
+        "6": 26.1,
+        "7": 25.07,
+        "8": 21.69,
+        "9": 16.82,
+        "10": 11.7,
+        "11": 7.96,
+        "12": 6.5
+      },
+      "precipitation_mm_mean": {
+        "1": 2.23,
+        "2": 2.2,
+        "3": 2.11,
+        "4": 2.04,
+        "5": 2.01,
+        "6": 3.59,
+        "7": 3.66,
+        "8": 3.65,
+        "9": 3.6,
+        "10": 2.07,
+        "11": 2.26,
+        "12": 2.24
+      }
+    },
+    "seasonal": {
+      "Winter": {
+        "climate_risk_score": 6.3566666666666665,
+        "temperature_c": 8.23,
+        "precipitation_mm": 2.2233333333333336
+      },
+      "Spring": {
+        "climate_risk_score": 8.436666666666667,
+        "temperature_c": 19.983333333333334,
+        "precipitation_mm": 2.0533333333333332
+      },
+      "Summer": {
+        "climate_risk_score": 9.023333333333333,
+        "temperature_c": 24.286666666666665,
+        "precipitation_mm": 3.6333333333333333
+      },
+      "Fall": {
+        "climate_risk_score": 6.5,
+        "temperature_c": 12.159999999999998,
+        "precipitation_mm": 2.643333333333333
+      }
+    },
+    "yearly": {
+      "climate_risk_score": {
+        "2020": 7.51,
+        "2021": 7.46,
+        "2022": 7.54,
+        "2023": 7.88,
+        "2024": 7.55
+      },
+      "temperature_c": {
+        "2020": 16.19,
+        "2021": 16.17,
+        "2022": 16.16,
+        "2023": 16.2,
+        "2024": 16.21
+      },
+      "precipitation_mm": {
+        "2020": 2.62,
+        "2021": 2.62,
+        "2022": 2.67,
+        "2023": 2.64,
+        "2024": 2.64
+      }
+    }
+  },
+  "extreme_events": {
+    "heat_waves": 419,
+    "drought_events": 3137,
+    "flood_events": 0,
+    "high_risk_events": 68
+  },
+  "recommendations": [
+    "Implement enhanced monitoring and early warning systems for Cairo",
+    "Implement enhanced monitoring and early warning systems for Mumbai",
+    "Implement enhanced monitoring and early warning systems for London",
+    "Increase preparedness measures during Jun",
+    "Increase preparedness measures during May",
+    "Increase preparedness measures during Jul",
+    "Develop water conservation strategies and drought monitoring"
+  ]
+}

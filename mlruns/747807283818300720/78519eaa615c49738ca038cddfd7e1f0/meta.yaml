@@ -1,0 +1,14 @@
+artifact_uri: file:///home/dk/Dev/Projects/Python/Climaris/mlruns/747807283818300720/78519eaa615c49738ca038cddfd7e1f0/artifacts
+end_time: 1756759172064
+entry_point_name: ''
+experiment_id: '747807283818300720'
+lifecycle_stage: active
+run_id: 78519eaa615c49738ca038cddfd7e1f0
+run_name: LSTM_ClimatePrediction
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756758508068
+status: 3
+tags: []
+user_id: dk

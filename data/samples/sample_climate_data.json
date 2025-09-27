@@ -1,0 +1,193 @@
+{
+  "metadata": {
+    "source": "climaris_sample_data",
+    "version": "1.0",
+    "description": "Sample climate data for Climaris development and testing",
+    "created": "2025-09-06T00:00:00Z",
+    "location": "Global sample locations"
+  },
+  "climate_stations": [
+    {
+      "station_id": "CLIM001",
+      "station_name": "Tropical Research Station",
+      "latitude": 0.0,
+      "longitude": 0.0,
+      "elevation": 10.5,
+      "country": "Ecuador",
+      "climate_zone": "Tropical",
+      "measurements": [
+        {
+          "timestamp": "2025-09-01T00:00:00Z",
+          "temperature": 28.5,
+          "humidity": 85.2,
+          "pressure": 1013.25,
+          "precipitation": 0.0,
+          "wind_speed": 5.2,
+          "wind_direction": 180,
+          "solar_radiation": 450.0
+        },
+        {
+          "timestamp": "2025-09-01T06:00:00Z",
+          "temperature": 26.8,
+          "humidity": 88.5,
+          "pressure": 1012.80,
+          "precipitation": 2.5,
+          "wind_speed": 7.1,
+          "wind_direction": 195,
+          "solar_radiation": 200.0
+        },
+        {
+          "timestamp": "2025-09-01T12:00:00Z",
+          "temperature": 32.1,
+          "humidity": 75.3,
+          "pressure": 1011.50,
+          "precipitation": 0.0,
+          "wind_speed": 3.8,
+          "wind_direction": 165,
+          "solar_radiation": 850.0
+        }
+      ]
+    },
+    {
+      "station_id": "CLIM002",
+      "station_name": "Arctic Monitoring Station",
+      "latitude": 78.0,
+      "longitude": 15.0,
+      "elevation": 120.0,
+      "country": "Svalbard",
+      "climate_zone": "Arctic",
+      "measurements": [
+        {
+          "timestamp": "2025-09-01T00:00:00Z",
+          "temperature": -5.2,
+          "humidity": 92.1,
+          "pressure": 1025.80,
+          "precipitation": 0.0,
+          "wind_speed": 12.5,
+          "wind_direction": 45,
+          "solar_radiation": 0.0
+        },
+        {
+          "timestamp": "2025-09-01T06:00:00Z",
+          "temperature": -7.8,
+          "humidity": 94.3,
+          "pressure": 1027.20,
+          "precipitation": 0.2,
+          "wind_speed": 15.2,
+          "wind_direction": 60,
+          "solar_radiation": 0.0
+        },
+        {
+          "timestamp": "2025-09-01T12:00:00Z",
+          "temperature": -3.5,
+          "humidity": 89.7,
+          "pressure": 1024.50,
+          "precipitation": 0.0,
+          "wind_speed": 8.9,
+          "wind_direction": 30,
+          "solar_radiation": 120.0
+        }
+      ]
+    },
+    {
+      "station_id": "CLIM003",
+      "station_name": "Desert Research Facility",
+      "latitude": 25.0,
+      "longitude": 45.0,
+      "elevation": 850.0,
+      "country": "Saudi Arabia",
+      "climate_zone": "Desert",
+      "measurements": [
+        {
+          "timestamp": "2025-09-01T00:00:00Z",
+          "temperature": 22.3,
+          "humidity": 35.2,
+          "pressure": 1008.75,
+          "precipitation": 0.0,
+          "wind_speed": 8.5,
+          "wind_direction": 270,
+          "solar_radiation": 0.0
+        },
+        {
+          "timestamp": "2025-09-01T06:00:00Z",
+          "temperature": 18.7,
+          "humidity": 42.1,
+          "pressure": 1010.20,
+          "precipitation": 0.0,
+          "wind_speed": 6.2,
+          "wind_direction": 285,
+          "solar_radiation": 0.0
+        },
+        {
+          "timestamp": "2025-09-01T12:00:00Z",
+          "temperature": 38.9,
+          "humidity": 18.5,
+          "pressure": 1005.30,
+          "precipitation": 0.0,
+          "wind_speed": 4.1,
+          "wind_direction": 250,
+          "solar_radiation": 950.0
+        }
+      ]
+    }
+  ],
+  "satellite_data": [
+    {
+      "satellite": "MODIS",
+      "sensor": "Terra",
+      "acquisition_time": "2025-09-01T10:30:00Z",
+      "coverage": "Global",
+      "data_type": "Land Surface Temperature",
+      "resolution": "1km",
+      "measurements": {
+        "lst_day": 32.5,
+        "lst_night": 18.2,
+        "ndvi": 0.45,
+        "albedo": 0.25,
+        "emissivity": 0.95
+      }
+    },
+    {
+      "satellite": "Sentinel-2",
+      "sensor": "MSI",
+      "acquisition_time": "2025-09-01T11:15:00Z",
+      "coverage": "Regional",
+      "data_type": "Multispectral",
+      "resolution": "10m",
+      "measurements": {
+        "blue": 0.12,
+        "green": 0.18,
+        "red": 0.25,
+        "nir": 0.45,
+        "swir1": 0.32,
+        "swir2": 0.28
+      }
+    }
+  ],
+  "climate_indicators": [
+    {
+      "indicator_type": "Heat Index",
+      "location": "Tropical Research Station",
+      "timestamp": "2025-09-01T12:00:00Z",
+      "value": 42.3,
+      "category": "Danger",
+      "description": "Extreme heat stress risk"
+    },
+    {
+      "indicator_type": "Wind Chill",
+      "location": "Arctic Monitoring Station",
+      "timestamp": "2025-09-01T00:00:00Z",
+      "value": -18.7,
+      "category": "Extreme",
+      "description": "Frostbite risk in minutes"
+    },
+    {
+      "indicator_type": "Drought Index",
+      "location": "Desert Research Facility",
+      "timestamp": "2025-09-01T12:00:00Z",
+      "value": 8.5,
+      "category": "Severe",
+      "description": "Severe drought conditions"
+    }
+  ]
+}

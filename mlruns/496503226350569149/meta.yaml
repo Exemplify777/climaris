@@ -1,0 +1,6 @@
+artifact_location: file:///home/dk/Dev/Projects/Python/Climaris/mlruns/496503226350569149
+creation_time: 1756557114483
+experiment_id: '496503226350569149'
+last_update_time: 1756557114483
+lifecycle_stage: active
+name: climaris-gnn

@@ -1,0 +1,76 @@
+# Climaris Production Environment Configuration
+# =============================================
+
+# Database Configuration
+POSTGRES_DB=climaris_prod
+POSTGRES_USER=climaris_user
+POSTGRES_PASSWORD=climaris_secure_password_2024
+POSTGRES_HOST=postgres
+POSTGRES_PORT=5432
+
+# Redis Configuration
+REDIS_PASSWORD=redis_secure_password_2024
+REDIS_HOST=redis
+REDIS_PORT=6379
+
+# Airflow Configuration
+AIRFLOW__CORE__SECRET_KEY=airflow_secret_key_2024_production
+AIRFLOW__WEBSERVER__SECRET_KEY=airflow_webserver_secret_2024
+AIRFLOW__CORE__EXECUTOR=CeleryExecutor
+AIRFLOW__CORE__SQL_ALCHEMY_CONN=postgresql+psycopg2://climaris_user:climaris_secure_password_2024@postgres:5432/climaris_prod
+AIRFLOW__CORE__FERNET_KEY=your_fernet_key_here
+AIRFLOW__CORE__DAGS_ARE_PAUSED_AT_CREATION=True
+AIRFLOW__CORE__LOAD_EXAMPLES=False
+AIRFLOW__API__AUTH_BACKENDS=airflow.api.auth.backend.session,airflow.api.auth.backend.basic_auth
+AIRFLOW__WEBSERVER__EXPOSE_CONFIG=False
+AIRFLOW__WEBSERVER__AUTHENTICATE=True
+AIRFLOW__WEBSERVER__AUTH_BACKEND=airflow.contrib.auth.backends.password_auth
+AIRFLOW__WEBSERVER__AUTH_ROLE=Admin
+
+# GeoServer Configuration
+GEOSERVER_ADMIN_USER=admin
+GEOSERVER_ADMIN_PASSWORD=geoserver_secure_password_2024
+GEOSERVER_USER=climaris
+GEOSERVER_PASSWORD=climaris_geoserver_password_2024
+
+# MLflow Configuration
+MLFLOW_TRACKING_USERNAME=mlflow_user
+MLFLOW_TRACKING_PASSWORD=mlflow_secure_password_2024
+MLFLOW_BACKEND_STORE_URI=postgresql://climaris_user:climaris_secure_password_2024@postgres:5432/climaris_prod
+MLFLOW_DEFAULT_ARTIFACT_ROOT=/opt/mlflow/artifacts
+
+# Grafana Configuration
+GRAFANA_ADMIN_USER=admin
+GRAFANA_ADMIN_PASSWORD=grafana_secure_password_2024
+
+# API Configuration
+API_SECRET_KEY=api_secret_key_2024_production
+API_DEBUG=False
+API_HOST=0.0.0.0
+API_PORT=5001
+
+# Dashboard Configuration
+DASHBOARD_SECRET_KEY=dashboard_secret_key_2024
+DASHBOARD_DEBUG=False
+DASHBOARD_HOST=0.0.0.0
+DASHBOARD_PORT=5002
+
+# Security Configuration
+SECRET_KEY=climaris_master_secret_key_2024
+ALLOWED_HOSTS=localhost,127.0.0.1,0.0.0.0
+CORS_ORIGINS=http://localhost:3000,http://localhost:5000,http://localhost:5001,http://localhost:5002,http://localhost:8080,http://localhost:8081
+
+# Monitoring Configuration
+PROMETHEUS_RETENTION_TIME=30d
+GRAFANA_ANONYMOUS_ACCESS=False
+
+# Data Configuration
+DATA_RETENTION_DAYS=365
+MAX_FILE_SIZE_MB=100
+ENABLE_DATA_VALIDATION=True
+
+# Performance Configuration
+WORKER_PROCESSES=4
+WORKER_CONNECTIONS=1000
+MAX_REQUESTS=1000
+TIMEOUT=300

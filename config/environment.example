@@ -1,0 +1,51 @@
+# Climaris Environment Configuration
+# Copy this file to .env and update the values as needed
+
+# Database Configuration
+POSTGRES_HOST=localhost
+POSTGRES_PORT=5432
+POSTGRES_DB=climaris
+POSTGRES_USER=climaris
+POSTGRES_PASSWORD=climaris
+DATABASE_URL=postgresql://climaris:climaris@localhost:5432/climaris
+
+# Redis Configuration
+REDIS_HOST=localhost
+REDIS_PORT=6379
+REDIS_PASSWORD=
+
+# API Configuration
+API_HOST=0.0.0.0
+API_PORT=5002
+SECRET_KEY=your-secret-key-change-in-production
+JWT_SECRET_KEY=your-jwt-secret-key
+ENCRYPTION_KEY=your-encryption-key
+
+# Airflow Configuration
+AIRFLOW__CORE__EXECUTOR=LocalExecutor
+AIRFLOW__CORE__SQL_ALCHEMY_CONN=postgresql://climaris:climaris@localhost:5432/airflow
+AIRFLOW__CORE__FERNET_KEY=your-fernet-key-here
+
+# GeoServer Configuration
+GEOSERVER_URL=http://localhost:8081/geoserver
+GEOSERVER_USER=admin
+GEOSERVER_PASSWORD=geoserver
+
+# MLflow Configuration
+MLFLOW_TRACKING_URI=http://localhost:5000
+MLFLOW_EXPERIMENT_NAME=climaris_models
+
+# Great Expectations Configuration
+GE_DATA_CONTEXT_PATH=./great_expectations
+
+# Monitoring Configuration
+PROMETHEUS_URL=http://localhost:9090
+GRAFANA_URL=http://localhost:3000
+
+# Logging Configuration
+LOG_LEVEL=INFO
+LOG_FORMAT=%(asctime)s - %(name)s - %(levelname)s - %(message)s
+
+# Development Configuration
+ENVIRONMENT=development
+DEBUG=true

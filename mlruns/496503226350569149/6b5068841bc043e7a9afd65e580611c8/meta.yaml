@@ -1,0 +1,14 @@
+artifact_uri: file:///home/dk/Dev/Projects/Python/Climaris/mlruns/496503226350569149/6b5068841bc043e7a9afd65e580611c8/artifacts
+end_time: 1756559376874
+entry_point_name: ''
+experiment_id: '496503226350569149'
+lifecycle_stage: active
+run_id: 6b5068841bc043e7a9afd65e580611c8
+run_name: gnn-20250830-180925
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756559365381
+status: 3
+tags: []
+user_id: dk

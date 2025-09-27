@@ -1,0 +1,14 @@
+artifact_uri: file:///home/dk/Dev/Projects/Python/Climaris/mlruns/482667345538231313/de590bd0c4584fa89b41fb3248309615/artifacts
+end_time: 1756564924188
+entry_point_name: ''
+experiment_id: '482667345538231313'
+lifecycle_stage: active
+run_id: de590bd0c4584fa89b41fb3248309615
+run_name: gnn_training_20250830_194138
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756564898784
+status: 3
+tags: []
+user_id: dk

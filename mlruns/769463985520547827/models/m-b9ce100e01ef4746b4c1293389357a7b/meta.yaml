@@ -1,0 +1,10 @@
+artifact_location: file:///home/dk/Dev/Projects/Python/Climaris/mlruns/769463985520547827/models/m-b9ce100e01ef4746b4c1293389357a7b/artifacts
+creation_timestamp: 1756561276448
+experiment_id: '769463985520547827'
+last_updated_timestamp: 1756561282630
+model_id: m-b9ce100e01ef4746b4c1293389357a7b
+model_type: null
+name: random_forest_model
+source_run_id: e5645026177c4d769eb03e4d44ce894b
+status: 2
+status_message: null

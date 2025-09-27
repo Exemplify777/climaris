@@ -1,0 +1,22 @@
+artifact_path: file:///home/dk/Dev/Projects/Python/Climaris/mlruns/747807283818300720/models/m-068feb8fccf6401494b2b2d70817cd09/artifacts
+flavors:
+  python_function:
+    data: data
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.tensorflow
+    python_version: 3.13.5
+  tensorflow:
+    code: null
+    data: data
+    keras_version: 2.20.0
+    model_type: keras
+    save_format: tf
+mlflow_version: 3.3.2
+model_id: m-068feb8fccf6401494b2b2d70817cd09
+model_size_bytes: 427054
+model_uuid: m-068feb8fccf6401494b2b2d70817cd09
+prompts: null
+run_id: 78519eaa615c49738ca038cddfd7e1f0
+utc_time_created: '2025-09-01 20:39:19.794482'

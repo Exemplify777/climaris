@@ -1,0 +1,10 @@
+artifact_location: file:///home/dk/Dev/Projects/Python/Climaris/mlruns/482667345538231313/models/m-04cbc11c15b9475fb7614e60dd0a24ea/artifacts
+creation_timestamp: 1756552382309
+experiment_id: '482667345538231313'
+last_updated_timestamp: 1756552386458
+model_id: m-04cbc11c15b9475fb7614e60dd0a24ea
+model_type: null
+name: scaler
+source_run_id: 23d821d58bf84b26a3ea0a53b4670887
+status: 2
+status_message: null

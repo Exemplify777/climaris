@@ -1,0 +1,10 @@
+artifact_location: file:///home/dk/Dev/Projects/Python/Climaris/mlruns/482667345538231313/models/m-97497f263b7f4304b6f8cefe430908ca/artifacts
+creation_timestamp: 1756563396987
+experiment_id: '482667345538231313'
+last_updated_timestamp: 1756563406830
+model_id: m-97497f263b7f4304b6f8cefe430908ca
+model_type: null
+name: gnn_model
+source_run_id: 632f1446dffb495fba8c7d048373cd7f
+status: 2
+status_message: null

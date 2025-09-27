@@ -1,0 +1,10 @@
+artifact_location: file:///home/dk/Dev/Projects/Python/Climaris/mlruns/482667345538231313/models/m-c4c63aab5ee24c2c84eb8e0e94684ddb/artifacts
+creation_timestamp: 1756552363977
+experiment_id: '482667345538231313'
+last_updated_timestamp: 1756552368206
+model_id: m-c4c63aab5ee24c2c84eb8e0e94684ddb
+model_type: null
+name: model
+source_run_id: b96e141fe4a74e259762c22980817b12
+status: 2
+status_message: null

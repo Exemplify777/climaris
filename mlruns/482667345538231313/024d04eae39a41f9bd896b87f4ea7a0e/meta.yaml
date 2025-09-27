@@ -1,0 +1,14 @@
+artifact_uri: file:///home/dk/Dev/Projects/Python/Climaris/mlruns/482667345538231313/024d04eae39a41f9bd896b87f4ea7a0e/artifacts
+end_time: 1756552883791
+entry_point_name: ''
+experiment_id: '482667345538231313'
+lifecycle_stage: active
+run_id: 024d04eae39a41f9bd896b87f4ea7a0e
+run_name: lstm_training_20250830_162032
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756552832570
+status: 4
+tags: []
+user_id: dk

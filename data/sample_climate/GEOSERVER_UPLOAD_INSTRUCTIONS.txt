@@ -1,0 +1,43 @@
+
+🌐 GEOSERVER UPLOAD INSTRUCTIONS
+================================
+
+1. ACCESS GEOSERVER:
+   - URL: http://localhost:8081/geoserver/web/
+   - Login: admin / geoserver
+
+2. CREATE WORKSPACE (if not exists):
+   - Go to: Data → Workspaces
+   - Click: "Add new workspace"
+   - Name: climaris
+   - URI: http://climaris.localhost/geoserver/climaris
+   - Click: Save
+
+3. UPLOAD GEOSPATIAL DATA (GeoJSON files):
+   - Go to: Data → Stores
+   - Click: "Add new store"
+   - Choose: "Directory of spatial files (shapefiles)"
+   - Workspace: climaris
+   - Connection: Browse to data/sample_climate/
+   - Click: Save
+   - Click: "Publish" for each layer
+
+4. UPLOAD CSV DATA:
+   - Go to: Data → Stores
+   - Click: "Add new store"
+   - Choose: "CSV"
+   - Workspace: climaris
+   - Connection: Browse to data/sample_climate/
+   - Click: Save
+   - Configure geometry columns (latitude, longitude)
+   - Click: "Publish"
+
+5. CONFIGURE LAYERS:
+   - Set appropriate CRS: EPSG:4326 (WGS84)
+   - Configure styling and symbology
+   - Set up time dimensions for temporal data
+
+6. ACCESS SERVICES:
+   - WMS: http://localhost:8081/geoserver/climaris/wms
+   - WFS: http://localhost:8081/geoserver/climaris/wfs
+   - WCS: http://localhost:8081/geoserver/climaris/wcs

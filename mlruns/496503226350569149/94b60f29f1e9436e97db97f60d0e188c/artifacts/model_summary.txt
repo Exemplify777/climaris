@@ -1,0 +1,7 @@
+Model: ClimateGNN
+Input dim: 20
+Hidden dim: 64
+Output dim: 1
+Num layers: 3
+Conv type: gcn
+Dropout: 0.2

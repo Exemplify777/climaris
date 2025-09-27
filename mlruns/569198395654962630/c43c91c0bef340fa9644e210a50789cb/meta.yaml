@@ -1,0 +1,14 @@
+artifact_uri: file:///home/dk/Dev/Projects/Python/Climaris/mlruns/569198395654962630/c43c91c0bef340fa9644e210a50789cb/artifacts
+end_time: null
+entry_point_name: ''
+experiment_id: '569198395654962630'
+lifecycle_stage: active
+run_id: c43c91c0bef340fa9644e210a50789cb
+run_name: random_forest_training_20250830_191417
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756563257432
+status: 1
+tags: []
+user_id: dk

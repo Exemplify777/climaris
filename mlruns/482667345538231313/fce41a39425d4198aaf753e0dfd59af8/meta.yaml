@@ -1,0 +1,14 @@
+artifact_uri: file:///home/dk/Dev/Projects/Python/Climaris/mlruns/482667345538231313/fce41a39425d4198aaf753e0dfd59af8/artifacts
+end_time: 1756552258147
+entry_point_name: ''
+experiment_id: '482667345538231313'
+lifecycle_stage: active
+run_id: fce41a39425d4198aaf753e0dfd59af8
+run_name: rf-regression-20250830-161050
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756552250359
+status: 3
+tags: []
+user_id: dk

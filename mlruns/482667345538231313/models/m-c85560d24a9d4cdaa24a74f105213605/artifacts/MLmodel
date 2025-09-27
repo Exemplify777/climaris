@@ -1,0 +1,14 @@
+artifact_path: file:///home/dk/Dev/Projects/Python/Climaris/mlruns/482667345538231313/models/m-c85560d24a9d4cdaa24a74f105213605/artifacts
+flavors:
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.1
+mlflow_version: 3.3.2
+model_id: m-c85560d24a9d4cdaa24a74f105213605
+model_size_bytes: 1531
+model_uuid: m-c85560d24a9d4cdaa24a74f105213605
+prompts: null
+run_id: 54f77b30e7bf4330a152b23bfc011c17
+utc_time_created: '2025-08-30 13:54:12.110897'

@@ -1,0 +1,172 @@
+version: 2
+
+sources:
+  - name: bronze
+    description: "Bronze layer containing raw climate data"
+    schema: bronze
+    tables:
+      - name: climate_data
+        description: "Raw climate data from various sources"
+        columns:
+          - name: id
+            description: "Primary key"
+            tests:
+              - not_null
+              - unique
+          - name: source_system
+            description: "Source system identifier"
+            tests:
+              - not_null
+              - accepted_values:
+                  values: ['satellite', 'ground_station', 'climate_model', 'external_api']
+          - name: ingestion_timestamp
+            description: "Timestamp when data was ingested"
+            tests:
+              - not_null
+          - name: raw_data
+            description: "Raw JSON data"
+            tests:
+              - not_null
+          - name: file_path
+            description: "Path to the source file"
+          - name: checksum
+            description: "File checksum for integrity"
+          - name: metadata
+            description: "Additional metadata"
+          - name: created_at
+            description: "Record creation timestamp"
+            tests:
+              - not_null
+
+  - name: silver
+    description: "Silver layer containing validated climate measurements"
+    schema: silver
+    tables:
+      - name: climate_measurements
+        description: "Validated and cleansed climate measurements"
+        columns:
+          - name: measurement_id
+            description: "Primary key for measurements"
+            tests:
+              - not_null
+              - unique
+          - name: location_id
+            description: "Location identifier"
+            tests:
+              - not_null
+          - name: measurement_type
+            description: "Type of measurement"
+            tests:
+              - not_null
+              - accepted_values:
+                  values: ['temperature', 'humidity', 'precipitation', 'pressure', 'wind_speed', 'wind_direction']
+          - name: value
+            description: "Measurement value"
+            tests:
+              - not_null
+          - name: unit
+            description: "Unit of measurement"
+            tests:
+              - not_null
+          - name: timestamp
+            description: "Measurement timestamp"
+            tests:
+              - not_null
+          - name: latitude
+            description: "Latitude coordinate"
+            tests:
+              - not_null
+              - dbt_utils.accepted_range:
+                  min_value: -90
+                  max_value: 90
+          - name: longitude
+            description: "Longitude coordinate"
+            tests:
+              - not_null
+              - dbt_utils.accepted_range:
+                  min_value: -180
+                  max_value: 180
+          - name: elevation
+            description: "Elevation in meters"
+          - name: source_system
+            description: "Source system"
+            tests:
+              - not_null
+          - name: quality_score
+            description: "Data quality score"
+            tests:
+              - not_null
+              - dbt_utils.accepted_range:
+                  min_value: 0.0
+                  max_value: 1.0
+          - name: validation_status
+            description: "Validation status"
+            tests:
+              - not_null
+              - accepted_values:
+                  values: ['validated', 'failed_validation']
+
+  - name: gold
+    description: "Gold layer containing analytics-ready climate risk indicators"
+    schema: gold
+    tables:
+      - name: climate_risk_indicators
+        description: "Climate risk indicators for different risk types"
+        columns:
+          - name: indicator_id
+            description: "Primary key for risk indicators"
+            tests:
+              - not_null
+              - unique
+          - name: location_id
+            description: "Location identifier"
+            tests:
+              - not_null
+          - name: risk_type
+            description: "Type of climate risk"
+            tests:
+              - not_null
+              - accepted_values:
+                  values: ['drought', 'flood', 'heat_wave', 'storm', 'wildfire']
+          - name: risk_score
+            description: "Risk score (0-100)"
+            tests:
+              - not_null
+              - dbt_utils.accepted_range:
+                  min_value: 0
+                  max_value: 100
+          - name: risk_category
+            description: "Risk category"
+            tests:
+              - not_null
+              - accepted_values:
+                  values: ['low', 'medium', 'high', 'extreme']
+          - name: confidence_level
+            description: "Confidence level in the risk assessment"
+            tests:
+              - not_null
+              - dbt_utils.accepted_range:
+                  min_value: 0.0
+                  max_value: 1.0
+          - name: calculation_date
+            description: "Date when risk was calculated"
+            tests:
+              - not_null
+          - name: latitude
+            description: "Latitude coordinate"
+            tests:
+              - not_null
+          - name: longitude
+            description: "Longitude coordinate"
+            tests:
+              - not_null
+          - name: elevation
+            description: "Elevation in meters"
+          - name: geometry
+            description: "Spatial geometry for GIS analysis"
+            tests:
+              - not_null
+          - name: created_at
+            description: "Record creation timestamp"
+            tests:
+              - not_null

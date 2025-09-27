@@ -1,0 +1,23 @@
+artifact_path: file:///home/dk/Dev/Projects/Python/Climaris/mlruns/482667345538231313/models/m-ef4faaa51518471cac2685e137eb7618/artifacts
+flavors:
+  python_function:
+    config:
+      device: null
+    data: data
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.pytorch
+    pickle_module_name: mlflow.pytorch.pickle_module
+    python_version: 3.13.5
+  pytorch:
+    code: null
+    model_data: data
+    pytorch_version: 2.8.0+cu128
+mlflow_version: 3.3.2
+model_id: m-ef4faaa51518471cac2685e137eb7618
+model_size_bytes: 71542
+model_uuid: m-ef4faaa51518471cac2685e137eb7618
+prompts: null
+run_id: cd28a8b09c7a4aa5b3c84cb33eb6e16d
+utc_time_created: '2025-09-01 16:56:10.028058'

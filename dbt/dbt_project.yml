@@ -1,0 +1,61 @@
+name: 'climaris'
+version: '1.0.0'
+config-version: 2
+
+profile: 'climaris'
+
+model-paths: ["models"]
+analysis-paths: ["analyses"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+target-path: "target"
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+models:
+  climaris:
+    bronze:
+      +materialized: table
+      +schema: bronze
+    silver:
+      +materialized: table
+      +schema: silver
+    gold:
+      +materialized: table
+      +schema: gold
+    staging:
+      +materialized: view
+      +schema: staging
+
+vars:
+  # Project variables
+  project_name: "climaris"
+  environment: "development"
+  
+  # Schema names
+  bronze_schema: "bronze"
+  silver_schema: "silver"
+  gold_schema: "gold"
+  staging_schema: "staging"
+  
+  # Table names
+  climate_data_table: "climate_data"
+  climate_measurements_table: "climate_measurements"
+  climate_risk_indicators_table: "climate_risk_indicators"
+  
+  # Data quality thresholds
+  min_quality_score: 0.7
+  max_missing_percentage: 0.1
+  outlier_threshold: 3.0
+
+dbt_packages:
+  - package: dbt_utils
+    version: 1.1.1
+  - package: dbt_expectations
+    version: 0.8.0
+  - package: dbt_audit_helper
+    version: 0.9.0

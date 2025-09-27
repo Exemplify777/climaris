@@ -1,0 +1,1 @@
+['latitude', 'longitude', 'temperature', 'humidity', 'pressure', 'wind_speed', 'precipitation', 'solar_radiation', 'co2_level', 'risk_score', 'confidence_score', 'value', 'elevation', 'hour', 'day_of_week', 'month', 'day_of_year', 'season', 'distance_from_mean', 'temp_elevation_interaction']

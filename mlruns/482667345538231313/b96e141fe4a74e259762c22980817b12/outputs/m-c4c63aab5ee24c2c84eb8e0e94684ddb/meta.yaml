@@ -1,0 +1,6 @@
+destination_id: m-c4c63aab5ee24c2c84eb8e0e94684ddb
+destination_type: MODEL_OUTPUT
+source_id: m-c4c63aab5ee24c2c84eb8e0e94684ddb
+source_type: RUN_OUTPUT
+step: 0
+tags: {}
